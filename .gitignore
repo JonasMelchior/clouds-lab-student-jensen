@@ -25,3 +25,5 @@ Thumbs.db
 *.tfstate.*
 .terraform.lock.hcl
 phase-6-capstone/terraform/terraform.tfvars
+.obsidian/
+.obsidian/
