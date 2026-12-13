@@ -1,5 +1,5 @@
 # Phase 3 — Comparison Writeup
-
+	
 Copy this file to `submission/phase3_comparison.md`, fill in every answer slot, and commit it:
 
 ```bash

@@ -1,0 +1,27 @@
+{
+  "phase": "4",
+  "chat_url": "https://chat-taavee5ola-uc.a.run.app",
+  "ui_url": "https://storage.googleapis.com/single-odyssey-510214-b4-eurecomgpt/index.html",
+  "before": {
+    "session_id": "grade-21ddbd",
+    "chat_replies": 3,
+    "instance": "b1e2f858",
+    "store": "memory",
+    "history_status": 200,
+    "message_count": 6
+  },
+  "sample": {
+    "question": "love and death",
+    "reply": "\nHad with's the son a propution appeast.\n\nMENENIUS:\nWell, cannnorg will my love ",
+    "retrieved": [
+      45,
+      26,
+      33
+    ]
+  },
+  "after": {
+    "instance": "186b52a3",
+    "history_status": 404,
+    "message_count": 0
+  }
+}

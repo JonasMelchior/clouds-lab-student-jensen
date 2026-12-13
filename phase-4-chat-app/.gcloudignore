@@ -5,3 +5,4 @@ ui/
 __pycache__/
 README.md
 TASKS.md
+.venv/
